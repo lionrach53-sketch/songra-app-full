@@ -1,0 +1,63 @@
+# Fichiers de build
+build/
+dist/
+*.log
+*.lock
+
+# Node
+node_modules/
+.env
+.env.local
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+venv/
+.venv/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle (Android)
+.gradle/
+local.properties
+*.apk
+*.aab
+*.dex
+*.class
+
+# Capacitor/Cordova
+capacitor-cordova-android-plugins/
+
+# Build artifacts
+MyAPK/build/
+MyAPK/.gradle/
+frontend-user/android/build/
+frontend-user/android/.gradle/
+frontend-user/tsconfig.app.tsbuildinfo
+frontend-expert/tsconfig.app.tsbuildinfo
+songra_app/build/
+songra_app_expert/build/
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+
+# DB
+*.db
+*.sqlite
+*.db-journal

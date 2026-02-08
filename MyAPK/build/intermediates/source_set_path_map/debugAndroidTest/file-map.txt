@@ -1,0 +1,4 @@
+com.songra.app.test-androidTest-0 C:\Users\BNT\Downloads\Compressed\resolve-hub\MyAPK\build\generated\res\resValues\androidTest\debug
+com.songra.app.test-mergeDebugAndroidTestResources-1 C:\Users\BNT\Downloads\Compressed\resolve-hub\MyAPK\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.songra.app.test-mergeDebugAndroidTestResources-2 C:\Users\BNT\Downloads\Compressed\resolve-hub\MyAPK\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.songra.app.test-merged_res-3 C:\Users\BNT\Downloads\Compressed\resolve-hub\MyAPK\build\intermediates\merged_res\debugAndroidTest

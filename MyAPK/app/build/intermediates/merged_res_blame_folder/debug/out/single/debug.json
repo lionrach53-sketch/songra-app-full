@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-hdpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-hdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-mdpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-mdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xxhdpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-ldpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-ldpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xhdpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-ldpi_ic_launcher.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-ldpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/layout_activity_splash.xml.flat",
+        "source": "com.songra.app-main-33:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.songra.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-anydpi-v21_ic_logo.xml.flat",
+        "source": "com.songra.app-pngs-27:/drawable-anydpi-v21/ic_logo.xml"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-xxxhdpi_ic_logo.png.flat",
+        "source": "com.songra.app-pngs-27:/drawable-xxxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "com.songra.app-merged_res-31:/drawable-anydpi-v21_ic_launcher.xml.flat",
+        "source": "com.songra.app-pngs-27:/drawable-anydpi-v21/ic_launcher.xml"
+    }
+]

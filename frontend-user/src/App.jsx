@@ -6,7 +6,9 @@ import {
   ChevronRight, Copy, Brain, Phone
 } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000/api';
+// En dev: fallback sur http://localhost:8000/api
+// En prod (build): définir VITE_API_URL="/api" pour passer via Nginx
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
 
 // Composant Image avec fallback
 const ImageWithFallback = ({ src, alt, className, onClick }) => {
@@ -366,12 +368,6 @@ const UserApp = () => {
     setLoading(true);
 
     try {
-      // Vérifier si le backend est accessible
-      const healthCheck = await fetch('http://localhost:8000/health');
-      if (!healthCheck.ok) {
-        throw new Error('Le serveur est indisponible. Veuillez réessayer plus tard.');
-      }
-
       const payload = {
         phone_number: phoneNumber,
         content: problem,

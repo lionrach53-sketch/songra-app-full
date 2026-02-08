@@ -9,7 +9,9 @@ import {
   BookOpen
 } from 'lucide-react';
 
-const API_URL = 'http://localhost:8000/api';
+// En dev: fallback sur http://localhost:8000/api
+// En prod (build): définir VITE_API_URL="/api" pour passer via Nginx
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
 
 // Composant de notification
 const Notification = ({ message, type, onClose }) => {
@@ -889,30 +891,10 @@ const App = () => {
   useEffect(() => {
     const token = localStorage.getItem('expertToken');
     if (token) {
-      // Vérifier si le backend est accessible
-      const checkBackend = async () => {
-        try {
-          const response = await fetch('http://localhost:8000/health');
-          if (!response.ok) {
-            addNotification(
-              'Backend non accessible. Vérifiez que le serveur est en cours d\'exécution.',
-              'error'
-            );
-          }
-        } catch (error) {
-          console.error('Backend non accessible:', error);
-          addNotification(
-            'Impossible de se connecter au backend. Vérifiez que le serveur est en cours d\'exécution sur http://localhost:8000',
-            'error'
-          );
-        }
-      };
-      
       setStep('dashboard');
       loadTickets();
       loadStats();
       startAutoRefresh();
-      checkBackend();
     }
 
     return () => {
